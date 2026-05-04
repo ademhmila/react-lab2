@@ -36,3 +36,98 @@
     transform: rotate(360deg);
   }
 }
+/* --- Style Global --- */
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f7f6; /* Une belle couleur de fond grise/bleutée */
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+/* --- Style pour les Conteneurs (Les "Cartes") --- */
+.app-container, form, div[style*="border"] {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* L'ombre qui donne l'effet 3D */
+  max-width: 600px;
+  margin: 20px auto;
+  border: none !important; /* Pour écraser les vieilles bordures */
+}
+
+/* --- Style pour les Titres --- */
+h1, h2, h3 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+/* --- Style pour les Boutons (Fazet l'animation) --- */
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease; /* L'animation fluide */
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px); /* Le bouton monte un peu quand on passe la souris */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+button:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* --- Style pour les Inputs (Champs de texte) --- */
+input[type="text"], 
+input[type="email"], 
+input[type="password"], 
+select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: calc(100% - 24px);
+  margin-bottom: 15px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* --- Style pour les Listes (Todo, Fruits, Shopping) --- */
+ul {
+  list-style-type: none; /* Enlève les points moches */
+  padding: 0;
+}
+
+li {
+  background: #f8f9fa;
+  margin-bottom: 8px;
+  padding: 12px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between; /* Espace le texte et le bouton */
+  align-items: center;
+  border-left: 4px solid #3498db;
+}
+
+/* Style spécial pour les Todo terminés */
+li.completed span {
+  text-decoration: line-through;
+  color: #95a5a6;
+}
+li.completed {
+  border-left-color: #2ecc71; /* Vert quand c'est fini */
+}
